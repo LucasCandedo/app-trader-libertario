@@ -1,0 +1,82 @@
+.currency-converter {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-color);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: var(--card-dark-bg-primary-color);
+  color: var(--text-dark-primary-color);
+  align-self: start;
+}
+
+.currency-converter-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.header-title {
+    color: var(--accent-color);
+}
+
+.header-action-config{
+    width: 2rem;
+}
+
+.header-action-config:hover {
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.currency-converter-calculator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+
+.calculator-from, .calculator-to {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    background-color: var(--card-dark-bg-secondary-color);
+    border-radius: 0.5rem;
+    width: 100%;
+}
+
+.from-amount-currency, .to-amount-currency {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: .5rem;
+}
+
+.calculator-from:has(.from-amount-input:focus) {
+    outline: 1px solid var(--accent-color);
+}
+
+.calculator-to:has(.to-amount-input:focus) {
+    outline: 1px solid var(--accent-color);
+}
+
+
+.from-amount-input, .to-amount-input {
+    flex: 1;
+    padding: 0.5rem;
+    font-size: 1.2rem;
+    border-radius: 0.5rem;
+    background-color: var(--card-dark-bg-primary-color);
+    color: var(--text-dark-primary-color);
+    outline: none;
+}
+
+.from-amount-select, .to-amount-select {
+    color: var(--text-dark-primary-color);
+}
+
+.transfer-currency {
+    cursor: pointer;
+    width: 32px;
+}

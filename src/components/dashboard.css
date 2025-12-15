@@ -1,0 +1,117 @@
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 1rem;
+    color: var(--text-dark-primary-color);
+    width: 100%;
+    min-width: 0;
+    height: calc(100vh - 66.5px);
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: var(--card-dark-bg-primary-color) transparent;
+}  
+
+
+.dashboard::-webkit-scrollbar {
+  width: 8px;
+}
+
+.dashboard::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.dashboard::-webkit-scrollbar-thumb {
+  background-color: var(--card-dark-bg-primary-color);
+  border-radius: 6px;
+}
+
+.dashboard::-webkit-scrollbar-thumb:hover {
+  background-color: var(--card-dark-bg-primary-color);
+}
+
+
+.dashboard-currency {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+}
+
+.currency-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+    background-color: var(--card-dark-background-color);
+    border: var(--border-size) solid var(--border-color);
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+.dashboard-dolar-blue-header, .dashboard-dolar-oficial-header, .dashboard-blue-euro-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 100;
+    font-size: 1rem;
+    color: var(--text-dark-secondary-color);
+}
+
+.currency-icon {
+    width: 32px;
+}
+
+.dolar-blue-info, .dolar-oficial-info, .blue-euro-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.currency-title {
+    color: var(--accent-color)
+}
+
+.price {
+    display: flex;
+    gap: 1rem;
+}
+
+.price-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: 100;
+    gap: .5rem;
+}
+
+.blue-euro-price-label, .dolar-blue-price-label, .dolar-oficial-price-label {
+    font-weight: 600;
+}
+
+@media (max-width: 1200px) {
+    .dashboard {
+        overflow: auto;
+    }
+
+    .dashboard-currency {
+        grid-template-columns: 1fr;
+    }
+
+    .currency-container {
+        flex-direction: row;
+    }
+
+    .dashboard-dolar-blue-header, .dashboard-dolar-oficial-header, .dashboard-blue-euro-header {
+        flex-direction: column;
+    }
+
+    .currency-icon {
+        width: 64px;
+    }
+}

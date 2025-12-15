@@ -1,0 +1,160 @@
+@charset "UTF-8";
+
+
+:root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-size : 100% ;                  
+  font-family: "Montserrat", sans-serif;
+  scroll-behavior : smooth ;          
+  
+  /* Custom properties */
+  --body-background-color: #122118;
+  --menu-background-color: #122118c9;
+
+  --text-dark-primary-color: #fff;
+  --text-dark-secondary-color: #ddd;
+
+  --card-dark-bg-primary-color: #1A2C22;
+  --card-dark-bg-secondary-color: #16352D;
+  --card-dark-bg-primary-hover-color: #19472C;
+
+  --filter-dark-bg-color: #254632;
+  --filter-dark-bg-hover-color: #417957;
+  --filter-dark-text-color: #ddd;
+  --filter-dark-bg-accent-color: #36E37B;
+  --filter-dark-text-accent-color: #111;
+
+  --tag-economy-color: #37e66b;
+  --tag-technology-color: #3794E6;
+  --tag-crypto-color: #E6C137;
+
+  --accent-color: #37E67D;
+
+  --border-size: 1px;
+  --border-color: #19472C;
+
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  html, body {
+    overflow-y: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    -webkit-animation: none !important;
+            animation: none !important;
+    -webkit-transition: none !important;
+    transition: none !important;
+  }
+}
+* , *::before , *::after{
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+  vertical-align: baseline;
+}
+*::before , *::after{
+  display: block;
+}
+
+img, picture, video, iframe, figure , canvas{
+  max-width: 100%;
+  width: 100%;
+  display: block;
+  height: initial;
+}
+a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  font-size: inherit;
+}
+p a {
+  display: inline;
+}
+li , menu, summary {
+  list-style: none;
+}
+ol{
+  counter-reset: revert;
+}
+html {
+  scroll-behavior: smooth;
+}
+h1, h2, h3, h4, h5, h6, p, span, a, strong, blockquote, i, b, u, em, mark, del, pre, code {
+  font:inherit;
+  line-height: 1em;
+  color: inherit;
+  text-decoration: none;
+  text-wrap: pretty;
+}
+mark{
+  background-color: transparent;
+}
+blockquote:before, blockquote:after, q:before, q:after {
+  content: "";
+  content: none;
+}
+form, input, textarea, select, button, label {
+  font:inherit;
+  hyphens: auto;
+  background-color: transparent;
+  color: inherit;
+  display: block;
+}
+textarea {
+  white-space: pre-wrap;
+}
+::placeholder {
+  color: unset;
+}
+button , label{
+  cursor: pointer;
+}
+table, tr, td , th, thead, tbody, tfoot{
+  border-collapse: collapse;
+  border-spacing: 0;
+  font:inherit;
+}
+svg {
+  width: 100%;
+  height: initial;
+  display: block;
+  fill: currentColor;
+}
+p svg{
+  display: inline;
+  width: initial;
+}
+:where([contenteditable]:not([contenteditable="false"])) {
+  -moz-user-modify: read-write;
+  -webkit-user-modify: read-write;
+  overflow-wrap: break-word;
+  -webkit-line-break: after-white-space;
+  -webkit-user-select: auto;
+}
+:where([draggable="true"]) {
+  -webkit-user-drag: element;
+}
+body {
+  background-color: var(--body-background-color);
+  padding-top: 3rem;
+  color:inherit;
+  line-height: 1.5em;
+  -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+          hyphens: auto;
+  font-smooth: always;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
